@@ -6,7 +6,7 @@
   const FINE = matchMedia('(hover: hover) and (pointer: fine)').matches;
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 
-  /* ---------- System Core counters (as on huntglobal.co: tick every 2s) ---------- */
+  /* ---------- System Core counters (as on talentbridge.co: tick every 2s) ---------- */
   $$('[data-tick]').forEach(el => {
     let v = +el.dataset.tick; const step = +el.dataset.step || 5;
     const put = () => { el.textContent = v.toLocaleString('en-US'); };

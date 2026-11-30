@@ -1,4 +1,4 @@
-/* Hunt Global — Sample 14 "Real". Only REAL material is rendered in 3D:
+/* Talentbridge — Sample 14 "Real". Only REAL material is rendered in 3D:
    - 'sphere': an orbit sphere tiled with the group's own photographs and product screens (motionsites "Orbit Sphere" pattern)
    - 'earth' : NASA Blue Marble day + city-lights night textures, focused on Singapore, arcs to the operating cities
    One shared WebGL canvas draws every visible [data-3d] slot (scissor), so it stays light on phones. */
